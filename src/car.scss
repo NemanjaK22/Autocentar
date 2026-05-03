@@ -1,0 +1,22 @@
+.car-card {
+  width: 95px;
+  padding: 12px;
+  border-radius: 14px;
+  border: 2px solid #9aa7b8;
+  background: #eef2f8;
+  text-align: center;
+}
+
+.car-card--selected {
+  background: #f4a64f;
+}
+
+.car-card__image {
+  width: 80px;
+  height: auto;
+}
+
+.car-card__price {
+  font-size: 13px;
+  margin: 6px 0 0;
+}

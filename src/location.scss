@@ -1,0 +1,43 @@
+.location-card {
+  background-color: rgba(255, 255, 255, 0.82);
+  border-radius: 22px;
+  padding: 22px 26px;
+  min-width: 260px;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.08);
+  backdrop-filter: blur(3px);
+
+  &__title {
+    margin: 0 0 18px 0;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #183b63;
+  }
+
+  &__address {
+    margin: 0;
+    font-size: 1rem;
+    color: #9aa3ad;
+    line-height: 1.4;
+
+    span {
+      color: #9aa3ad;
+      font-weight: 500;
+    }
+  }
+
+  &__address:last-child {
+    color: #c88a3d;
+    font-weight: 600;
+  }
+
+  .location-card {
+  width: 230px;
+  min-height: 70px;
+  padding: 18px 22px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.75);
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+}

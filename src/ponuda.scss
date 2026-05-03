@@ -1,0 +1,42 @@
+.ponuda {
+  display: grid;
+  grid-template-columns: 42% 38% 160px;
+  align-items: center;
+  gap: 25px;
+  padding: 35px 55px;
+  background: white;
+}
+
+.ponuda-car img {
+  width: 100%;
+  max-width: 480px;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 35px 50px;
+}
+
+.ponuda-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.ponuda-card {
+  width: 75px;
+  height: 90px;
+  border: 2px solid #9badc0;
+  border-radius: 12px;
+  background: #eef4fb;
+  cursor: pointer;
+}
+
+.ponuda-card.active {
+  background: #f2a84b;
+}
+
+.ponuda-card img {
+  width: 65px;
+}

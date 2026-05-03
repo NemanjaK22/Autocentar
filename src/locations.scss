@@ -1,0 +1,30 @@
+.locations-section {
+  height: 250px;
+  background-size: cover;
+  background-position: center;
+}
+
+.locations-content {
+  padding: 35px 40px;
+}
+
+.locations-title {
+  margin: 0 0 18px 0;
+  color: #14395c;
+  font-size: 18px;
+}
+
+.locations-list {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+}
+
+.location {
+  width: 230px;
+  min-height: 70px;
+  padding: 18px 22px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.75);
+  text-align: center;
+}
